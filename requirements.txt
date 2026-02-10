@@ -1,0 +1,15 @@
+# HEALIX - Hackathon Stable Requirements (Windows-friendly)
+
+streamlit==1.41.1
+numpy==1.26.4
+opencv-python==4.10.0.84
+pillow==10.4.0
+
+# OCR
+paddleocr==3.1.1
+
+# Ollama python client (local LLM/VLM calls)
+ollama==0.4.4
+
+# Utilities
+python-dateutil==2.9.0.post0
